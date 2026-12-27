@@ -10,6 +10,10 @@ config.py:3 (commit 64ed88f1c2)  GitHub token  ghp_****  [github-token]
 1 secrets found in 42 commits
 ```
 
+The pre-commit hook stopping a commit that contains a (fake) password:
+
+![Terminal: git commit is blocked and the scanner reports a hardcoded password in hook-test.txt, line 1](docs/blocked-commit.png)
+
 ## Setup
 
 You need Python 3.10+ and Git 2.36+. There is nothing to install.
